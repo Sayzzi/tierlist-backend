@@ -1,0 +1,11 @@
+/Users/kubja/ExamenTI/jakubMoczulskiExamenTi/backend/Domain/bin/Debug/net9.0/Domain.deps.json
+/Users/kubja/ExamenTI/jakubMoczulskiExamenTi/backend/Domain/bin/Debug/net9.0/Domain.dll
+/Users/kubja/ExamenTI/jakubMoczulskiExamenTi/backend/Domain/bin/Debug/net9.0/Domain.pdb
+/Users/kubja/ExamenTI/jakubMoczulskiExamenTi/backend/Domain/obj/Debug/net9.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kubja/ExamenTI/jakubMoczulskiExamenTi/backend/Domain/obj/Debug/net9.0/Domain.AssemblyInfoInputs.cache
+/Users/kubja/ExamenTI/jakubMoczulskiExamenTi/backend/Domain/obj/Debug/net9.0/Domain.AssemblyInfo.cs
+/Users/kubja/ExamenTI/jakubMoczulskiExamenTi/backend/Domain/obj/Debug/net9.0/Domain.csproj.CoreCompileInputs.cache
+/Users/kubja/ExamenTI/jakubMoczulskiExamenTi/backend/Domain/obj/Debug/net9.0/Domain.dll
+/Users/kubja/ExamenTI/jakubMoczulskiExamenTi/backend/Domain/obj/Debug/net9.0/refint/Domain.dll
+/Users/kubja/ExamenTI/jakubMoczulskiExamenTi/backend/Domain/obj/Debug/net9.0/Domain.pdb
+/Users/kubja/ExamenTI/jakubMoczulskiExamenTi/backend/Domain/obj/Debug/net9.0/ref/Domain.dll
